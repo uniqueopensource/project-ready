@@ -80,3 +80,7 @@ Normal exit 0 means the scan finished. With --strict, confirmed missing items or
 Add static manifest readers in bin/ready.cjs (or bin/manifests.py for Python standard library formats). Emit the project, type, name, requested range, evidence status and detail for each item. Distinguish declaration, installation and version compatibility. For a new ecosystem, cover fresh checkout, complete install, intentional optional omission, malformed manifest and workspace layouts before advertising installed-package checks.
 
 Bundled semver is distributed under its included license in vendor/semver.
+
+## Related tools
+
+On Windows, if VS Code and PowerShell see different versions of Node or npm, [Windows Setup Doctor](https://github.com/Unique50101/windowssetupdoctor) helps you find the tool paths before you change your setup.
