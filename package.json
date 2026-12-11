@@ -17,10 +17,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Unique50101/project-ready.git"
+    "url": "git+https://github.com/uniqueopensource/project-ready.git"
   },
-  "homepage": "https://github.com/Unique50101/project-ready#readme",
+  "homepage": "https://github.com/uniqueopensource/project-ready#readme",
   "bugs": {
-    "url": "https://github.com/Unique50101/project-ready/issues"
+    "url": "https://github.com/uniqueopensource/project-ready/issues"
   }
 }

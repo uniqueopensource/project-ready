@@ -14,13 +14,13 @@ npx @unique50101/project-ready@beta
 
 ## See a setup problem get fixed
 
-![A missing API_URL is flagged on the first scan and passes after it is added to .env](https://raw.githubusercontent.com/Unique50101/project-ready/main/docs/setup-demo.gif)
+![A missing API_URL is flagged on the first scan and passes after it is added to .env](https://raw.githubusercontent.com/uniqueopensource/project-ready/main/docs/setup-demo.gif)
 
-Tried it on your own repository? [Report a missed check or false alarm](https://github.com/Unique50101/project-ready/issues/new?template=scan-feedback.yml).
+Tried it on your own repository? [Report a missed check or false alarm](https://github.com/uniqueopensource/project-ready/issues/new?template=scan-feedback.yml).
 
 ## Example scan
 
-![Project Ready terminal output grouped by android/app and functions, with missing Gradle, Firebase packages and environment keys](https://raw.githubusercontent.com/Unique50101/project-ready/main/docs/example-scan.png)
+![Project Ready terminal output grouped by android/app and functions, with missing Gradle, Firebase packages and environment keys](https://raw.githubusercontent.com/uniqueopensource/project-ready/main/docs/example-scan.png)
 
 In this scan, the functions folder declares Firebase packages that the scanner could not find locally. Its environment template also lists keys that are missing from the checked environment. The last column suggests a next step for each row.
 
@@ -41,7 +41,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: Unique50101/project-ready@main
+      - uses: uniqueopensource/project-ready@main
 ```
 
 Open the workflow run's **Summary** to see the result.
@@ -83,4 +83,4 @@ Bundled semver is distributed under its included license in vendor/semver.
 
 ## Related tools
 
-On Windows, if VS Code and PowerShell see different versions of Node or npm, [Windows Setup Doctor](https://github.com/Unique50101/windowssetupdoctor) helps you find the tool paths before you change your setup.
+On Windows, if VS Code and PowerShell see different versions of Node or npm, [Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor) helps you find the tool paths before you change your setup.
