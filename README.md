@@ -1,5 +1,7 @@
 # Project Ready
 
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/project-ready#run-with-docker)
+
 Check a repository for missing packages, incompatible Node.js versions and missing environment variables. The CLI groups results by project folder and shows what to fix in a terminal table.
 
 ## Quick start
@@ -11,6 +13,16 @@ npx @unique50101/project-ready@beta
 ```
 
 [View the beta on npm](https://www.npmjs.com/package/@unique50101/project-ready)
+
+## Run with Docker
+
+No Node.js or Python needed. From the repository you want to inspect:
+
+```sh
+docker run --rm -v "${PWD}:/work" $(docker build -q https://github.com/uniqueopensource/project-ready.git)
+```
+
+The first run builds the image from this repository, so it takes a little longer. The command is the same in Bash, zsh and PowerShell.
 
 ## See a setup problem get fixed
 
