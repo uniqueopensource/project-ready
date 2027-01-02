@@ -1,6 +1,51 @@
-# Project Ready
+<div align="center">
 
+<h1>Project Ready</h1>
+
+**Check whether a project is ready to run.**
+
+Find missing packages, the wrong Node.js version and missing environment variables.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/project-ready/releases) · [Issues](https://github.com/uniqueopensource/project-ready/issues)
+
+[![npm version](https://img.shields.io/npm/v/@unique50101/project-ready?logo=npm&logoColor=white&label=npm&color=CB3837)](https://www.npmjs.com/package/@unique50101/project-ready)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/project-ready?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/project-ready)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/project-ready?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/project-ready/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
+
+**npx (Node.js)**
+
+```sh
+npx @unique50101/project-ready
+```
+
+**Windows (PowerShell)**
+
+```powershell
+irm https://raw.githubusercontent.com/uniqueopensource/project-ready/main/install.ps1 | iex
+```
+
+**Windows (Command Prompt)**
+
+```bat
+powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/uniqueopensource/project-ready/main/install.ps1 | iex"
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/uniqueopensource/project-ready/main/install.sh | sh
+```
+
+Works on a computer without Node.js or Python. Everything it needs comes along. Run it again any time to update.
+
+Then run it. If the command is not found, open a new terminal window first.
+
+```sh
+project-ready
+```
 
 Check a repository for missing packages, incompatible Node.js versions and missing environment variables. The CLI groups results by project folder and shows what to fix in a terminal table.
 
