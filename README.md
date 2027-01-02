@@ -143,9 +143,10 @@ Bundled semver is distributed under its included license in vendor/semver.
 On Windows, if VS Code and PowerShell see different versions of Node or npm, [Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor) helps you find the tool paths before you change your setup.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/project-ready/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/project-ready/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/project-ready/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/project-ready/main/.github/contributors/count.svg" alt="3" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/project-ready/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/project-ready/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
   <a href="https://github.com/durgeshmatam" title="durgeshmatam"><img src="https://raw.githubusercontent.com/uniqueopensource/project-ready/main/.github/contributors/durgeshmatam.svg" width="40" height="40" alt="durgeshmatam"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
