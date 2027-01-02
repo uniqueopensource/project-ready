@@ -10,7 +10,6 @@ Find missing packages, the wrong Node.js version and missing environment variabl
 
 [![npm version](https://img.shields.io/npm/v/@unique50101/project-ready?logo=npm&logoColor=white&label=npm&color=CB3837)](https://www.npmjs.com/package/@unique50101/project-ready)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/project-ready?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/project-ready)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/project-ready?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/project-ready/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
